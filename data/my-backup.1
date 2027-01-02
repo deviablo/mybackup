@@ -1,0 +1,26 @@
+.TH MY-BACKUP 1 "January 2027" "My Backup 1.0.0"
+.SH NAME
+my-backup \- automatic daily backup of your folders
+.SH SYNOPSIS
+.B my-backup
+[\fB\-\-background\fR] [\fB\-\-lang\fR \fICODE\fR] [\fB\-\-demo\fR \fIFOLDER\fR] [\fB\-\-light\fR|\fB\-\-dark\fR] [\fB\-\-version\fR]
+.SH DESCRIPTION
+Copies folders to a second drive, a USB stick or a network drive, once a day or by hand.
+Backups are normal files and can be read without this program.
+.SH OPTIONS
+.TP
+.B \-\-background
+Start without a window. Used after signing in.
+.TP
+.BI \-\-lang " CODE"
+Use this language: en, de, es, fr, it or pt-BR.
+.TP
+.BI \-\-demo " FOLDER"
+Pretend to be another PC that lives in \fIFOLDER\fR. Never touches real files.
+.SH FILES
+.TP
+.I ~/.local/share/my-backup
+Settings and history.
+.TP
+.I ~/.config/autostart/io.github.deviablo.mybackup.desktop
+Start after signing in.

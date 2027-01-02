@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=My Backup
+Comment=Automatic daily backup of your folders
+Comment[de]=Sichert deine Ordner jeden Tag automatisch
+Comment[es]=Copia de seguridad diaria y automática de tus carpetas
+Comment[fr]=Sauvegarde automatique de vos dossiers, chaque jour
+Comment[it]=Backup automatico quotidiano delle tue cartelle
+Comment[pt_BR]=Backup diário e automático das suas pastas
+Exec=my-backup
+Icon=io.github.deviablo.mybackup
+Terminal=false
+Categories=GTK;Utility;Archiving;
+Keywords=backup;restore;copy;sync;
+Keywords[de]=Backup;Sicherung;Datensicherung;Wiederherstellen;
+StartupNotify=true
+X-GNOME-UsesNotifications=true

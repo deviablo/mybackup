@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="a" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c3d5ea"/></linearGradient>
+    <linearGradient id="b" x2="1" y2="1"><stop stop-color="#3f8bff"/><stop offset="1" stop-color="#1546c8"/></linearGradient>
+    <linearGradient id="c" x2="1" y2="1"><stop stop-color="#6fe0ff"/><stop offset="1" stop-color="#1a7df0"/></linearGradient>
+  </defs>
+  <g transform="matrix(.543 .3135 -.543 .3135 48 37)"><rect width="100" height="100" rx="20" fill="#5d7da6"/></g>
+  <g transform="matrix(.543 .3135 -.543 .3135 48 36)"><rect width="100" height="100" rx="20" fill="#87a6cc"/></g>
+  <g transform="matrix(.543 .3135 -.543 .3135 48 34.5)"><rect width="100" height="100" rx="20" fill="#87a6cc"/></g>
+  <g transform="matrix(.543 .3135 -.543 .3135 48 33)"><rect width="100" height="100" rx="20" fill="#87a6cc"/></g>
+  <g transform="matrix(.543 .3135 -.543 .3135 48 31.5)"><rect width="100" height="100" rx="20" fill="#87a6cc"/></g>
+  <g transform="matrix(.543 .3135 -.543 .3135 48 30)"><rect width="100" height="100" rx="20" fill="#87a6cc"/></g>
+  <g transform="matrix(.543 .3135 -.543 .3135 48 28.5)"><rect width="100" height="100" rx="20" fill="url(#a)"/><circle cx="82" cy="82" r="8.5" fill="#1fd37e"/></g>
+  <g transform="matrix(.543 .3135 -.543 .3135 48 12.4)" opacity=".96"><rect width="100" height="100" rx="20" fill="url(#b)"/><rect x="1.5" y="1.5" width="97" height="97" rx="18.5" fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".35"/></g>
+  <g transform="matrix(.543 .3135 -.543 .3135 48 -3.67)" opacity=".95"><rect width="100" height="100" rx="20" fill="url(#c)"/><rect x="1.5" y="1.5" width="97" height="97" rx="18.5" fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".7"/></g>
+</svg>

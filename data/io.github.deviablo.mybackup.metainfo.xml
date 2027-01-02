@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.deviablo.mybackup</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>My Backup</name>
+  <summary>Automatic daily backup of your folders</summary>
+  <summary xml:lang="de">Sichert deine Ordner jeden Tag automatisch</summary>
+  <developer id="io.github.deviablo"><name>Deviablo</name></developer>
+  <description>
+    <p>Copies your folders every day to a second drive, a USB stick or a network drive. Without any cloud, and as normal files that can be read without the app.</p>
+    <p xml:lang="de">Sichert deine Ordner jeden Tag auf eine zweite Festplatte, einen USB-Stick oder ein Netzlaufwerk. Ohne Cloud und als normale Dateien, die auch ohne die App lesbar sind.</p>
+    <ul>
+      <li>Set up in two steps, then it runs by itself</li>
+      <li xml:lang="de">In zwei Schritten eingerichtet, dann läuft es von selbst</li>
+      <li>Reads back and checks every copy</li>
+      <li xml:lang="de">Liest jede Kopie zurück und prüft sie</li>
+      <li>Keeps deleted files and older versions for 30 days</li>
+      <li xml:lang="de">Hebt gelöschte Dateien und alte Versionen 30 Tage auf</li>
+      <li>Finds the backup on a new PC and brings everything back</li>
+      <li xml:lang="de">Findet das Backup auf einem neuen PC und bringt alles zurück</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.deviablo.mybackup.desktop</launchable>
+  <url type="homepage">https://github.com/deviablo/mybackup</url>
+  <url type="bugtracker">https://github.com/deviablo/mybackup/issues</url>
+  <screenshots>
+    <screenshot type="default"><image>https://raw.githubusercontent.com/deviablo/mybackup/main/data/screenshots/overview.png</image></screenshot>
+    <screenshot><image>https://raw.githubusercontent.com/deviablo/mybackup/main/data/screenshots/restore.png</image></screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <supports><control>pointing</control><control>keyboard</control><control>touch</control></supports>
+  <requires><display_length compare="ge">360</display_length></requires>
+  <releases><release version="1.0.0" date="2027-01-02"/></releases>
+</component>

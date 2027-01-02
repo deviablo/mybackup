@@ -1,0 +1,71 @@
+/* Only what is special about this app. Everything else comes from the desktop. */
+.stage {
+  border-radius: 18px;
+  color: white;
+  background-color: #0a2f6b;
+  background-image:
+    radial-gradient(480px 360px at 2% 0%, alpha(#5a6bff, 0.55), alpha(#5a6bff, 0)),
+    radial-gradient(460px 380px at 80% 70%, alpha(#3fd0ff, 0.5), alpha(#3fd0ff, 0)),
+    linear-gradient(115deg, #06152f, #0a2f6b 55%, #0b57b0);
+}
+.stage.bad {
+  background-image:
+    radial-gradient(480px 360px at 2% 0%, alpha(#5a6bff, 0.55), alpha(#5a6bff, 0)),
+    radial-gradient(460px 380px at 80% 70%, alpha(#ff9254, 0.38), alpha(#ff9254, 0)),
+    linear-gradient(115deg, #06152f, #0a2f6b 55%, #0b57b0);
+}
+.stage .hero { font-size: 2.1em; font-weight: 700; }
+.stage .big { font-size: 1.85em; font-weight: 700; }
+.stage .huge { font-size: 2.5em; font-weight: 800; }
+.stage .soft { color: #d5e2f5; }
+.stage .slogan { font-size: 1.45em; font-weight: 700; }
+.stage .percent { font-size: 1.25em; font-weight: 700; }
+.stage button.main { background: white; color: #0a2f6b; }
+.stage button.main:hover { background: #dcebff; }
+.stage button.main:active { background: #c5dcfa; }
+.stage button.glass { background: alpha(white, 0.14); color: white; box-shadow: inset 0 0 0 1px alpha(white, 0.25); }
+.stage button.glass:hover { background: alpha(white, 0.22); }
+.stage button.glass:active { background: alpha(white, 0.3); }
+.stage button:focus-visible { outline-color: white; outline-offset: 2px; }
+.stage .tone-good { color: #5df2b0; }
+.stage .tone-work { color: #6fdcff; }
+.stage .tone-bad { color: #ffb27a; }
+.stage .tone-away { color: #9fc3ee; }
+
+button.tile { padding: 14px 16px; border-radius: 14px; background: @card_bg_color; box-shadow: 0 0 0 1px alpha(black, 0.05), 0 1px 3px 1px alpha(black, 0.07); font-weight: normal; }
+button.tile:hover { background: mix(@card_bg_color, @window_fg_color, 0.05); }
+button.tile.on { background: mix(@window_bg_color, @accent_bg_color, 0.1); box-shadow: inset 0 0 0 2px @accent_bg_color; }
+button.tile.add { background: none; box-shadow: none; border: 1.5px dashed alpha(currentColor, 0.35); }
+button.tile.add:hover { background: alpha(currentColor, 0.05); }
+.tick { min-width: 22px; min-height: 22px; border-radius: 11px; background: @accent_bg_color; color: @accent_fg_color; -gtk-icon-size: 14px; }
+.tile .name { font-weight: 600; }
+
+.day { min-height: 26px; border-radius: 6px; background: alpha(currentColor, 0.12); }
+.day.ok { background: #1fa66f; }
+.day.bad { background: #e0762f; }
+
+.chip { padding: 2px 9px; border-radius: 99px; font-size: 0.88em; background: alpha(currentColor, 0.08); }
+.chip.new { color: @accent_color; background: alpha(@accent_bg_color, 0.13); }
+.chip.changed { color: @purple_4; background: alpha(@purple_3, 0.16); }
+.chip.warn { color: @warning_color; background: alpha(@warning_bg_color, 0.18); }
+.dark .chip.changed { color: @purple_1; }
+
+.dot { min-width: 12px; min-height: 12px; border-radius: 6px; background: #1fa66f; }
+.dot.quiet { min-width: 8px; min-height: 8px; margin: 0 2px; background: alpha(currentColor, 0.45); }
+.dot.warn { background: #e0762f; }
+
+.step { min-width: 8px; min-height: 8px; border-radius: 4px; background: alpha(currentColor, 0.18); }
+.step.on { min-width: 24px; background: @accent_bg_color; }
+
+.cal { min-width: 34px; min-height: 34px; padding: 0; border-radius: 10px; font-weight: normal; font-size: 0.92em; color: alpha(white, 0.65); background: alpha(white, 0.09); }
+.cal.ok { background: #5df2b0; color: #06213a; font-weight: 600; }
+.cal.bad { background: #ffb27a; color: #3a1600; font-weight: 600; }
+.cal.future { background: none; }
+.cal.today { box-shadow: 0 0 0 2px alpha(white, 0.75); }
+.cal:disabled { filter: none; opacity: 1; }
+button.cal.ok:hover { background: #8df7c8; }
+button.cal.bad:hover { background: #ffcba5; }
+
+.files { background: none; }
+.files > row { padding: 6px 12px; }
+.section { font-weight: 600; font-size: 0.92em; opacity: 0.75; }
